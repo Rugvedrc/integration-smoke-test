@@ -1,4 +1,9 @@
-# integration-smoke-test
+# integration-smoke-test: API Health Checks for Python and CI/CD
+
+<!-- overview -->
+**A lightweight Python library that checks an external API with one request** and returns a structured result: error category, hint, suggested action and latency. Install with `pip install integration-smoke-test` ([PyPI](https://pypi.org/project/integration-smoke-test/)).
+
+<!-- /overview -->
 
 A lightweight Python library for fast, single-probe health checks on external APIs. Designed for CI/CD pipelines, monitoring dashboards, and fail-fast integration checks.
 
@@ -183,3 +188,23 @@ result = check_integration(
 ## License
 
 MIT License. See `LICENSE` file for details.
+
+## FAQ
+
+### How do I check whether an API is healthy in Python?
+
+Run `check_integration(url=...)` and read `result["ok"]`.
+
+### Does it raise exceptions on network errors?
+
+Probe errors are returned as structured data.
+
+### Does it retry?
+
+No. It sends exactly one request per call.
+
+## Author
+
+Built by **[Rugved Rajesh Chandekar](https://rugved.me/)** ([@Rugvedrc](https://github.com/Rugvedrc)), AI/ML and backend engineer in Bengaluru, India.
+
+[Website](https://rugved.me/) · [LinkedIn](https://linkedin.com/in/rugvedchandekar) · [Google Scholar](https://scholar.google.co.in/citations?user=ujRXbHoAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0009-4584-0541)
